@@ -1,0 +1,10 @@
+G:\SalinasGrantIPT\SalinasCarwash\bin\Debug\SalinasCarwash.dacpac
+G:\SalinasGrantIPT\SalinasCarwash\bin\Debug\SalinasCarwash.dll
+G:\SalinasGrantIPT\SalinasCarwash\bin\Debug\SalinasCarwash.pdb
+G:\SalinasGrantIPT\SalinasCarwash\obj\Debug\SalinasCarwash.sqlproj.AssemblyReference.cache
+G:\SalinasGrantIPT\SalinasCarwash\obj\Debug\SalinasCarwash.dll
+G:\SalinasGrantIPT\SalinasCarwash\obj\Debug\SalinasCarwash.pdb
+G:\SalinasGrantIPT\SalinasCarwash\obj\Debug\Model.xml
+G:\SalinasGrantIPT\SalinasCarwash\obj\Debug\refactor.xml
+G:\SalinasGrantIPT\SalinasCarwash\obj\Debug\postdeploy.sql
+G:\SalinasGrantIPT\SalinasCarwash\obj\Debug\predeploy.sql
